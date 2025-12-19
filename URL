@@ -1,0 +1,32 @@
+URL Port
+storage.googleapis.com/openshift-release 443
+quayio-production-s3.s3.amazonaws.com 443
+oso-rhc4tp-docker-registry.s3-us-west2.amazonaws.com
+443
+rhc4tp-prod-z8cxf-image-registry-us-east-1-
+evenkyleffocxqvofrk.s3.dualstack.us-east1.amazonaws.com
+443
+s3-us-east-1-r-w.amazonaws.com 443
+s3-us-west-2-r-w.amazonaws.com 443
+
+
+For the RedHat OpenShift Container Platform Setup
+these above mentioned URLs needs to be whitelisted.
+Please find below the purpose of these URL:
+1. A source of release image signatures, although
+the Cluster Version Operator needs only a single
+functioning source.
+2. Required to access Quay image content in AWS
+3. Required for Sonatype Nexus, F5 Big IP
+operators.
+4. Provides access to container images hosted on
+registry.connect.redhat.com
+5. Depending on the firewall it could be needed to
+add the following ones to be able to download
+image blob.
+6. Depending on the firewall it could be needed to
+add the fllowing ones to be able to download
+image blob
+
+
+https://docs.redhat.com/en/documentation/openshift_container_platform/4.16/html/installation_configuration/configuring-firewall
